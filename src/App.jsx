@@ -96,7 +96,10 @@ function App() {
               key={wine.name}
             >
               <div className="wine-image">
-                <img src={wine.image} alt={wine.name} />
+                <img
+  src={`${import.meta.env.BASE_URL}${wine.image.replace(/^\//, '')}`}
+  alt={wine.name}
+/>
               </div>
 
               <div className="wine-name">{wine.name}</div>
@@ -133,7 +136,7 @@ function App() {
           >
             <div className="event-ad-image">
               <img
-                src="/images/event-banner.jpg"
+                src={`${import.meta.env.BASE_URL}images/event-banner.jpg`}
                 alt="自社イベント"
               />
             </div>
